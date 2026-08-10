@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Xujie Lv 👋
 
-<!--
-**lvsir18/lvsir18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Undergraduate student at the School of Computer Science, Sichuan University.
 
-Here are some ideas to get you started:
+🔬 My current research interests include:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Large Language Models (LLMs)
+- Natural Language Processing (NLP)
+- Retrieval-Augmented Generation (RAG) and Knowledge-Augmented Generation (KAG)
+- Reinforcement Learning (RL) and Deep Reinforcement Learning (DRL)
+- Multi-aircraft Trajectory Prediction
+- Intelligent Air Traffic Management
+- Evolutionary Computation and Optimization
+
+## 🔭 Current Work
+
+- 🧬 **SCIKAG** — Knowledge-Augmented QA for AI for Science in biology
+- ✈️ **Multi-aircraft Trajectory Prediction** — LLM-enhanced spatiotemporal interaction modeling
+- 🛫 **Airport Taxiway Path Planning** — Evolutionary optimization for conflict-aware taxiway routing
+
+## 🛠️ Tech Stack
+
+`Python` `PyTorch` `LLM` `NLP` `RAG/KAG` `RL/DRL` `Graph Neural Networks` `Evolutionary Computation`
+
+## 📫 Contact
+
+- GitHub: [@lvsir18](https://github.com/lvsir18)
+- Mail:[lvxujie1227@gmail.com]

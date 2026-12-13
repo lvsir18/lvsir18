@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="298" viewBox="0 0 1080 298" role="img">
-<title>Xujie Lv · Agent Systems × LLM Post-Training</title>
+<title>Xujie Lv · LLM &amp; Agent Post-Training</title>
 <defs>
   <radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="847" cy="154" r="310">
     <stop stop-color="#4b61ff" stop-opacity=".22"/><stop offset="1" stop-color="#4b61ff" stop-opacity="0"/>
@@ -75,8 +75,6 @@
 <path d="M53 46l10 9-10 9m16 0h16" fill="none" stroke="#65f5cd" stroke-width="4"/>
 <text x="101" y="63" fill="#65f5cd" font-size="23" font-family="Menlo,Consolas,'Liberation Mono',monospace" font-weight="500" letter-spacing="1">@lvsir18</text>
 <text x="47" y="161" fill="#f4f8ff" font-size="96" font-family="Arial,Helvetica,sans-serif" font-weight="700" letter-spacing="-5">Xujie Lv</text>
-<text x="52" y="213" fill="#65f5cd" font-size="30" font-family="Arial,Helvetica,sans-serif" font-weight="600" letter-spacing="-0.8">Agent Systems</text>
-<text x="280" y="213" fill="#abbed6" font-size="29" font-family="Arial,Helvetica,sans-serif" font-weight="400" letter-spacing="0">×</text>
-<text x="313" y="213" fill="#c2a3ff" font-size="30" font-family="Arial,Helvetica,sans-serif" font-weight="600" letter-spacing="-0.8">LLM Post-Training</text>
+<text x="52" y="213" fill="#65f5cd" font-size="36" font-family="Arial,Helvetica,sans-serif" font-weight="600" letter-spacing="-1">LLM &amp; Agent <tspan fill="#c2a3ff">Post-Training</tspan></text>
 <text x="53" y="261" fill="#abbed6" font-size="17" font-family="Menlo,Consolas,'Liberation Mono',monospace" font-weight="400" letter-spacing="1.35">ALGORITHM ENGINEER · SICHUAN UNIVERSITY</text>
 </svg>

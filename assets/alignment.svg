@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="520" height="274" viewBox="0 0 520 274" role="img">
+<title>CS336 · GSM8K strict accuracy</title>
+<defs>
+  <radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="440" cy="-42" r="337">
+    <stop stop-color="#9958ff" stop-opacity=".22"/><stop offset="1" stop-color="#9958ff" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#87bfff" opacity=".105"/></pattern>
+  <linearGradient id="ink" x1="0" y1=".4" x2="1" y2=".6"><stop stop-color="#46f8cc"/><stop offset=".36" stop-color="#5ee6ff"/><stop offset=".57" stop-color="#708bff"/><stop offset=".8" stop-color="#b090ff"/><stop offset="1" stop-color="#e8baff"/></linearGradient>
+  <rect id="bg" width="520" height="274" rx="20"/>
+</defs>
+<use xlink:href="#bg" fill="#090f1d"/>
+<use xlink:href="#bg" fill="url(#glow)"/>
+<use xlink:href="#bg" fill="url(#grid)"/>
+<text x="28" y="41" fill="#c2a3ff" font-size="17" font-family="Menlo,Consolas,'Liberation Mono',monospace" font-weight="500" letter-spacing="1">02  /  POST-TRAINING</text>
+<path d="M473 46l17-17m-16 0h16v16" fill="none" stroke="#c2a3ff" stroke-width="2.8"/>
+<text x="26" y="94" fill="#f4f8ff" font-size="41" font-family="Arial,Helvetica,sans-serif" font-weight="700" letter-spacing="-1.5">CS336 · Alignment</text>
+<text x="28" y="136" fill="#f4f8ff" font-size="18" font-family="Menlo,Consolas,'Liberation Mono',monospace" font-weight="500" letter-spacing="0">SFT</text>
+<rect x="148" y="121" rx="4" width="244" height="15" fill="#222d47"/><rect x="148" y="121" rx="4" width="152.62" height="15" fill="#707fbb"/>
+<text x="411" y="136" fill="#abbed6" font-size="19" font-family="Menlo,Consolas,'Liberation Mono',monospace" font-weight="600" letter-spacing="0">25.02%</text>
+<text x="28" y="169" fill="#f4f8ff" font-size="18" font-family="Menlo,Consolas,'Liberation Mono',monospace" font-weight="500" letter-spacing="0">DPO</text>
+<rect x="148" y="154" rx="4" width="244" height="15" fill="#222d47"/><rect x="148" y="154" rx="4" width="165.13" height="15" fill="#9495ef"/>
+<text x="411" y="169" fill="#abbed6" font-size="19" font-family="Menlo,Consolas,'Liberation Mono',monospace" font-weight="600" letter-spacing="0">27.07%</text>
+<text x="28" y="202" fill="#f4f8ff" font-size="18" font-family="Menlo,Consolas,'Liberation Mono',monospace" font-weight="500" letter-spacing="0">GRPO + KL</text>
+<rect x="148" y="187" rx="4" width="244" height="15" fill="#222d47"/><rect x="148" y="187" rx="4" width="220.15" height="15" fill="#c2a3ff"/>
+<text x="411" y="202" fill="#c2a3ff" font-size="19" font-family="Menlo,Consolas,'Liberation Mono',monospace" font-weight="600" letter-spacing="0">36.09%</text>
+<text x="28" y="248" fill="#abbed6" font-size="17" font-family="Menlo,Consolas,'Liberation Mono',monospace" font-weight="400" letter-spacing="0">GSM8K  /  strict accuracy  /  n = 1,319</text>
+</svg>

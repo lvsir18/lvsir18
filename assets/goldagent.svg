@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="520" height="274" viewBox="0 0 520 274" role="img">
+<title>GoldAgent · Tool use and evidence verification</title>
+<defs>
+  <radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="440" cy="-42" r="337">
+    <stop stop-color="#00c595" stop-opacity=".22"/><stop offset="1" stop-color="#00c595" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#87bfff" opacity=".105"/></pattern>
+  <linearGradient id="ink" x1="0" y1=".4" x2="1" y2=".6"><stop stop-color="#46f8cc"/><stop offset=".36" stop-color="#5ee6ff"/><stop offset=".57" stop-color="#708bff"/><stop offset=".8" stop-color="#b090ff"/><stop offset="1" stop-color="#e8baff"/></linearGradient>
+  <rect id="bg" width="520" height="274" rx="20"/>
+</defs>
+<use xlink:href="#bg" fill="#090f1d"/>
+<use xlink:href="#bg" fill="url(#glow)"/>
+<use xlink:href="#bg" fill="url(#grid)"/>
+<text x="28" y="41" fill="#65f5cd" font-size="17" font-family="Menlo,Consolas,'Liberation Mono',monospace" font-weight="500" letter-spacing="1">01  /  AGENT SYSTEMS</text>
+<path d="M473 46l17-17m-16 0h16v16" fill="none" stroke="#65f5cd" stroke-width="2.8"/>
+<text x="26" y="94" fill="#f4f8ff" font-size="41" font-family="Arial,Helvetica,sans-serif" font-weight="700" letter-spacing="-1.5">GoldAgent</text>
+<g fill="none" stroke="#53e6c8" stroke-width="2">
+<path d="M125 161C161 161 145 123 185 123H319C357 123 346 161 387 161M125 161H387M125 161C161 161 145 199 185 199H319C357 199 346 161 387 161" opacity=".7"/>
+<path d="M378 155l9 6-9 6"/>
+</g>
+<rect x="28" y="141" width="97" height="40" rx="8" fill="#0c2530" stroke="#368579"/>
+<text text-anchor="middle" x="76.5" y="167.0" fill="#65f5cd" font-size="18" font-family="Menlo,Consolas,'Liberation Mono',monospace" font-weight="500" letter-spacing="0">Agent</text>
+<rect x="389" y="141" width="103" height="40" rx="8" fill="#0c2530" stroke="#368579"/>
+<text text-anchor="middle" x="440.5" y="167.0" fill="#65f5cd" font-size="18" font-family="Menlo,Consolas,'Liberation Mono',monospace" font-weight="500" letter-spacing="0">Verify</text>
+<rect x="185" y="108" width="137" height="30" rx="8" fill="#0c2530" stroke="#368579"/>
+<text text-anchor="middle" x="253.5" y="129.0" fill="#f4f8ff" font-size="18" font-family="Menlo,Consolas,'Liberation Mono',monospace" font-weight="500" letter-spacing="0">Prices</text>
+<rect x="185" y="146" width="137" height="30" rx="8" fill="#0c2530" stroke="#368579"/>
+<text text-anchor="middle" x="253.5" y="167.0" fill="#f4f8ff" font-size="18" font-family="Menlo,Consolas,'Liberation Mono',monospace" font-weight="500" letter-spacing="0">News</text>
+<rect x="185" y="184" width="137" height="30" rx="8" fill="#0c2530" stroke="#368579"/>
+<text text-anchor="middle" x="253.5" y="205.0" fill="#f4f8ff" font-size="18" font-family="Menlo,Consolas,'Liberation Mono',monospace" font-weight="500" letter-spacing="0">Backtest</text>
+<text x="28" y="248" fill="#abbed6" font-size="17" font-family="Menlo,Consolas,'Liberation Mono',monospace" font-weight="400" letter-spacing="0">63 eval scenarios  /  12 categories</text>
+</svg>

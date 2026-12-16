@@ -7,14 +7,14 @@
   <a href="https://github.com/lvsir18/lvsir18/blob/main/README.md">English</a>
 </p>
 
+我是**吕旭杰（Peter）**，来自四川大学计算机学院，专注于 **LLM 与 Agent 后训练**。我关注如何通过监督微调和强化学习，提升模型的推理能力和 Agent 在多步任务中使用工具的能力。
+
 <p align="center">
   <a href="https://www.tencentcloud.com/act/pro/cps?intl_cps_key=2f4a8cf72cac09dbb3628515d50f836e" target="_blank" rel="sponsored noopener noreferrer">
     <img src="https://lvsir18.github.io/assets/img/tencent-cloud-promo.svg?v=2" width="100%" alt="腾讯云国际站限时特惠：Lighthouse、CVM 云服务器、云数据库低至 $1.68/月起（推广）">
   </a>
 </p>
 <p align="center"><sub>推广</sub> · <strong><a href="https://www.tencentcloud.com/act/pro/cps?intl_cps_key=2f4a8cf72cac09dbb3628515d50f836e" target="_blank" rel="sponsored noopener noreferrer">腾讯云国际站热门云产品限时特惠，低至 $1.68/月起 →</a></strong></p>
-
-我是**吕旭杰（Peter）**，来自四川大学计算机学院，专注于 **LLM 与 Agent 后训练**。我关注如何通过监督微调和强化学习，提升模型的推理能力和 Agent 在多步任务中使用工具的能力。
 
 ## 开源项目
 

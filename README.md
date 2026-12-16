@@ -7,14 +7,14 @@
   <a href="https://github.com/lvsir18/lvsir18/blob/main/README.zh-CN.md">简体中文</a>
 </p>
 
+I’m **Xujie Lv (Peter)** at Sichuan University. I work on **post-training for LLMs and agents**, using supervised fine-tuning and reinforcement learning to improve reasoning and tool use in multi-step tasks.
+
 <p align="center">
   <a href="https://www.tencentcloud.com/act/pro/cps?intl_cps_key=2f4a8cf72cac09dbb3628515d50f836e" target="_blank" rel="sponsored noopener noreferrer">
     <img src="https://lvsir18.github.io/assets/img/tencent-cloud-promo-en.svg?v=2" width="100%" alt="Sponsored: Tencent Cloud International limited-time offer — Lighthouse, CVM cloud servers and databases from $1.68/mo">
   </a>
 </p>
 <p align="center"><sub>Sponsored</sub> · <strong><a href="https://www.tencentcloud.com/act/pro/cps?intl_cps_key=2f4a8cf72cac09dbb3628515d50f836e" target="_blank" rel="sponsored noopener noreferrer">Tencent Cloud International: Lighthouse, CVM and cloud databases from $1.68/mo →</a></strong></p>
-
-I’m **Xujie Lv (Peter)** at Sichuan University. I work on **post-training for LLMs and agents**, using supervised fine-tuning and reinforcement learning to improve reasoning and tool use in multi-step tasks.
 
 ## Open source
 

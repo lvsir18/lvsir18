@@ -9,13 +9,6 @@
 
 我是**吕旭杰（Peter）**，来自四川大学计算机学院，专注于 **LLM 与 Agent 后训练**。我关注如何通过监督微调和强化学习，提升模型的推理能力和 Agent 在多步任务中使用工具的能力。
 
-<p align="center">
-  <a href="https://www.tencentcloud.com/act/pro/cps?intl_cps_key=2f4a8cf72cac09dbb3628515d50f836e" target="_blank" rel="sponsored noopener noreferrer">
-    <img src="https://lvsir18.github.io/assets/img/tencent-cloud-promo.svg?v=2" width="100%" alt="腾讯云国际站限时特惠：Lighthouse、CVM 云服务器、云数据库低至 $1.68/月起（推广）">
-  </a>
-</p>
-<p align="center"><sub>推广</sub> · <strong><a href="https://www.tencentcloud.com/act/pro/cps?intl_cps_key=2f4a8cf72cac09dbb3628515d50f836e" target="_blank" rel="sponsored noopener noreferrer">腾讯云国际站热门云产品限时特惠，低至 $1.68/月起 →</a></strong></p>
-
 ## 开源项目
 
 <img src="./assets/layers.svg" width="24" height="24" align="absmiddle" alt=""> &nbsp;**[CS336](https://github.com/lvsir18/CS336Spring-2026-Learning-Assignments)** · 从 BPE 分词、Transformer 训练到 SFT、DPO 与 GRPO 的实验实现。
@@ -33,3 +26,10 @@
 ## 中文学习笔记
 
 [CMU AI Agents](https://github.com/lvsir18/CMU-AI-Agents-Autumn-2026-Learning-Notes) &nbsp;·&nbsp; [Stanford CS336](https://github.com/lvsir18/CS336Spring-2026-Learning-Notes) &nbsp;·&nbsp; [Stanford CS224N](https://github.com/lvsir18/CS224n-Winter-2026-Learning-Notes)
+
+<p align="center">
+  <a href="https://www.tencentcloud.com/act/pro/cps?intl_cps_key=2f4a8cf72cac09dbb3628515d50f836e" target="_blank" rel="sponsored noopener noreferrer">
+    <img src="https://lvsir18.github.io/assets/img/tencent-cloud-promo.svg?v=2" width="100%" alt="腾讯云国际站限时特惠：Lighthouse、CVM 云服务器、云数据库低至 $1.68/月起（推广）">
+  </a>
+</p>
+<p align="center"><sub>推广</sub> · <strong><a href="https://www.tencentcloud.com/act/pro/cps?intl_cps_key=2f4a8cf72cac09dbb3628515d50f836e" target="_blank" rel="sponsored noopener noreferrer">腾讯云国际站热门云产品限时特惠，低至 $1.68/月起 →</a></strong></p>

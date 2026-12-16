@@ -9,13 +9,6 @@
 
 I’m **Xujie Lv (Peter)** at Sichuan University. I work on **post-training for LLMs and agents**, using supervised fine-tuning and reinforcement learning to improve reasoning and tool use in multi-step tasks.
 
-<p align="center">
-  <a href="https://www.tencentcloud.com/act/pro/cps?intl_cps_key=2f4a8cf72cac09dbb3628515d50f836e" target="_blank" rel="sponsored noopener noreferrer">
-    <img src="https://lvsir18.github.io/assets/img/tencent-cloud-promo-en.svg?v=2" width="100%" alt="Sponsored: Tencent Cloud International limited-time offer — Lighthouse, CVM cloud servers and databases from $1.68/mo">
-  </a>
-</p>
-<p align="center"><sub>Sponsored</sub> · <strong><a href="https://www.tencentcloud.com/act/pro/cps?intl_cps_key=2f4a8cf72cac09dbb3628515d50f836e" target="_blank" rel="sponsored noopener noreferrer">Tencent Cloud International: Lighthouse, CVM and cloud databases from $1.68/mo →</a></strong></p>
-
 ## Open source
 
 <img src="./assets/layers.svg" width="24" height="24" align="absmiddle" alt=""> &nbsp;**[CS336](https://github.com/lvsir18/CS336Spring-2026-Learning-Assignments)** · Language model training from BPE to SFT, DPO and GRPO.
@@ -33,3 +26,10 @@ I’m **Xujie Lv (Peter)** at Sichuan University. I work on **post-training for 
 ## Course notes in Chinese
 
 [CMU AI Agents](https://github.com/lvsir18/CMU-AI-Agents-Autumn-2026-Learning-Notes) &nbsp;·&nbsp; [Stanford CS336](https://github.com/lvsir18/CS336Spring-2026-Learning-Notes) &nbsp;·&nbsp; [Stanford CS224N](https://github.com/lvsir18/CS224n-Winter-2026-Learning-Notes)
+
+<p align="center">
+  <a href="https://www.tencentcloud.com/act/pro/cps?intl_cps_key=2f4a8cf72cac09dbb3628515d50f836e" target="_blank" rel="sponsored noopener noreferrer">
+    <img src="https://lvsir18.github.io/assets/img/tencent-cloud-promo-en.svg?v=2" width="100%" alt="Sponsored: Tencent Cloud International limited-time offer — Lighthouse, CVM cloud servers and databases from $1.68/mo">
+  </a>
+</p>
+<p align="center"><sub>Sponsored</sub> · <strong><a href="https://www.tencentcloud.com/act/pro/cps?intl_cps_key=2f4a8cf72cac09dbb3628515d50f836e" target="_blank" rel="sponsored noopener noreferrer">Tencent Cloud International: Lighthouse, CVM and cloud databases from $1.68/mo →</a></strong></p>
